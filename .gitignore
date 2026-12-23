@@ -1,0 +1,5 @@
+*.mp4
+*.avi
+.env
+.ipynb_checkpoints/
+__pycache__/
